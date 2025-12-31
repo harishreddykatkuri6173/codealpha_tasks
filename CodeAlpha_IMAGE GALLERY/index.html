@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <title>Professional Image Gallery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container py-4">
+
+  <!-- Header -->
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h3>📸 Image Gallery</h3>
+    <button onclick="toggleTheme()" class="btn btn-outline-primary btn-sm">🌙 / ☀️</button>
+  </div>
+
+  <!-- Search -->
+  <input type="text" id="searchInput" class="form-control mb-3" placeholder="Search images...">
+
+  <!-- Categories -->
+  <div class="text-center mb-4">
+    <button class="cat-btn active" onclick="filterCategory('all', this)">All</button>
+    <button class="cat-btn" onclick="filterCategory('nature', this)">Nature</button>
+    <button class="cat-btn" onclick="filterCategory('city', this)">City</button>
+    <button class="cat-btn" onclick="filterCategory('animals', this)">Animals</button>
+    <button class="cat-btn" onclick="filterCategory('travel', this)">Travel</button>
+  </div>
+
+  <!-- Gallery -->
+  <div class="row g-3" id="gallery">
+
+    <!-- 🌿 Nature -->
+    <div class="col-6 col-md-4 gallery-item nature" data-title="Forest">
+      <img src="NATURE/Ananthagiri-1600x900.webp" alt="hillstation" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="Mountain">
+      <img src="NATURE/IMG-20231227-WA0010.jpg" alt="homestayview" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="River">
+      <img src="NATURE/iStock_000001282358Large.jpg" alt="windmillgarden" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="Forest">
+      <img src="NATURE/Kondeti_View_Point.jpg" alt="Forest" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="Mountain">
+      <img src="NATURE/1-IMG-20231227-WA0012.jpg" alt="Hillgarden" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="River">
+      <img src="NATURE/1-WhatsApp Image 2025-12-30 at 22.13.27.jpeg" alt="forest" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="Forest">
+      <img src="NATURE/WhatsApp Image 2025-12-30 at 22.29.38.jpeg" alt="sunset" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="Mountain">
+      <img src="NATURE/4-IMG-20231227-WA0018.jpg" alt="nature" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="River">
+      <img src="NATURE/tsm_shutterstock_427186.jpg" alt="redhill" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="Forest">
+      <img src="NATURE/6-IMG-20231227-WA0021.jpg" alt="teagarden" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="Mountain">
+      <img src="NATURE/northindia hill.jfif" alt="northindiahill" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="River">
+      <img src="NATURE/photo-1602216056096-3b40cc0c9944.jfif" alt="natureboat" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item nature" data-title="River">
+      <img src="NATURE/5-IMG-20231227-WA0020.jpg" alt="greencity" onclick="openViewer(this)">
+    </div>
+
+    <!-- 🏙 City -->
+   <div class="col-6 col-md-4 gallery-item city" data-title="City">
+      <img src="CITY/28350408591_f73a8b08ce_o-scaled.webp" alt="paris" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="Buildings">
+      <img src="CITY/aerial-view-burj-khalifa-dubai-downtown-skyline-fountain-united-arab-emirates-uae-financial-district-business-area-171679350.webp" alt="Dubai" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="Bridge">
+      <img src="CITY/depositphotos669042260xl-1734400332096.jpg" alt="hyderabad" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="City">
+      <img src="CITY/dreamstime_8835911.jpg" alt="City" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="Buildings">
+      <img src="CITY/iStock_000003404983Medium.jpg" alt="Buildings" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="Bridge">
+      <img src="CITY/iStock_000008839946Large.jpg" alt="twintower" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="City">
+      <img src="CITY/iStock_000009322821Large.jpg" alt="nightcircularbridge" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="Buildings">
+      <img src="CITY/london-city.jpg" alt="london-city" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="Bridge">
+      <img src="CITY/UDAIPUR.jpg" alt="city" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="City">
+      <img src="CITY/Mumbai.jpg" alt="City" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="Buildings">
+      <img src="CITY/AYODYA.jfif" alt="temple" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item city" data-title="Bridge">
+      <img src="CITY/CABLE BRIDE.jfif" alt="Bridge" onclick="openViewer(this)">
+    </div>
+
+    <!-- 🐾 Animals -->
+    <div class="col-6 col-md-4 gallery-item animals" data-title="Dog">
+      <img src="ANIMALS/iStock_000001458747Large.jpg" alt="polarbear" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item animals" data-title="Horse">
+      <img src="ANIMALS/iStock_000003574105Medium.jpg" alt="marinefishes" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item animals" data-title="Bird">
+      <img src="ANIMALS/iStock_000003979118Large.jpg" alt="sealion" onclick="openViewer(this)">
+    </div>
+     <div class="col-6 col-md-4 gallery-item animals" data-title="Dog">
+      <img src="ANIMALS/shutterstock_1563305.jpg" alt="monitorlizard" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item animals" data-title="Horse">
+      <img src="ANIMALS/shutterstock_2747856.jpg" alt="stingray" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item animals" data-title="Bird">
+      <img src="ANIMALS/tiStock_000003574105Medium.jpg" alt="marinefish" onclick="openViewer(this)">
+    </div>
+     <div class="col-6 col-md-4 gallery-item animals" data-title="Dog">
+      <img src="ANIMALS/iStock_000001458747Large.jpg" alt="icebear" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item animals" data-title="Horse">
+      <img src="ANIMALS/fox.jfif" alt="fox" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item animals" data-title="Bird">
+      <img src="ANIMALS/giraffee.jfif" alt="giraffee" onclick="openViewer(this)">
+    </div>
+     <div class="col-6 col-md-4 gallery-item animals" data-title="Dog">
+      <img src="https://picsum.photos/id/1024/800/600" alt="eagle" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item animals" data-title="Horse">
+      <img src="ANIMALS/lion.jfif" alt="lion" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item animals" data-title="Bird">
+      <img src="ANIMALS/rhino.jfif" alt="rhino" onclick="openViewer(this)">
+    </div>
+
+    <!-- ✈ Travel -->
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Beach">
+      <img src="TRAVEL/Allepay-kerala.jfif" alt="Allepay-kerala" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Road">
+      <img src="TRAVEL/arunachal temple.jfif" alt="temple" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Desert">
+      <img src="TRAVEL/AYODYA.jfif" alt="temple" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Beach">
+      <img src="TRAVEL/CABLE BRIDE.jfif" alt="Bridge" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Road">
+      <img src="TRAVEL/Charminar-888x1024.webp" alt="charminar" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Desert">
+      <img src="TRAVEL/kashi.jfif" alt="temple" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Beach">
+      <img src="TRAVEL/must-visit-tourist-places-near-hyderabad-within-500-km-20240817052556.jpg" alt="telangana-tourism" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Road">
+      <img src="TRAVEL/tshutterstock_22295701.jpg" alt="liberty" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Desert">
+      <img src="TRAVEL/tshutterstock_25157860.jpg" alt="london-city" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Beach">
+      <img src="TRAVEL/tshutterstock_35302951.jpg" alt="disney-land" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Road">
+      <img src="TRAVEL/tshutterstock_823342.jpg" alt="dance" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Desert">
+      <img src="TRAVEL/red-fort-delhi-440x330.jpg" alt="red-fort" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Beach">
+      <img src="https://picsum.photos/id/1056/800/600" alt="Beach" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Road">
+      <img src="TRAVEL/tshutterstock_16600912.jpg" alt="train" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Desert">
+      <img src="TRAVEL/Swarnagiri-Temple-819x1024.webp" alt="temple" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Beach">
+      <img src="https://picsum.photos/id/1056/800/600" alt="Beach" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Road">
+      <img src="TRAVEL/gateway-mumbai.jfif" alt="gateway-mumbai" onclick="openViewer(this)">
+    </div>
+    <div class="col-6 col-md-4 gallery-item travel" data-title="Desert">
+      <img src="https://picsum.photos/id/1002/800/600" alt="Desert" onclick="openViewer(this)">
+    </div>
+
+  </div>
+</div>
+
+<!-- Fullscreen Viewer -->
+<div class="viewer" id="viewer">
+  <span class="close-btn" onclick="closeViewer()">✕</span>
+  <button class="nav prev" onclick="changeImage(-1)">❮</button>
+  <img id="viewerImage" alt="viewerImage">
+  <button class="nav next" onclick="changeImage(1)">❯</button>
+  <div class="counter" id="counter"></div>
+  <button class="play-btn" onclick="toggleSlideshow()">▶ / ⏸</button>
+</div>
+
+<script src="script.js"></script>
+<script src="bootstrap.js"></script>
+</body>
+</html>

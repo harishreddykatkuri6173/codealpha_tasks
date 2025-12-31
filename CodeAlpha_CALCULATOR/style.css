@@ -1,0 +1,61 @@
+body {
+    background: #121212;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Mini calculator container */
+.mini-calculator {
+    width: 220px;
+    background: #eab197;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+}
+
+/* Display */
+.display {
+    height: 45px;
+    background: #f5ebeb;
+    color: #121313;
+    font-size: 1.4rem;
+    text-align: right;
+    padding: 6px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    overflow-x: auto;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    height: 38px;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    padding: 0;
+}
+
+/* Operator buttons */
+.btn-operator {
+    background-color: #ff9800;
+    color: white;
+}
+
+/* Equal button */
+.btn-equal {
+    background-color: #28a745;
+    color: white;
+}
+
+/* Clear button */
+.btn-clear {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Hover effects */
+button:hover {
+    opacity: 0.9;
+}
